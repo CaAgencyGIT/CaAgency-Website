@@ -1059,7 +1059,7 @@ export const germanMarketPages: Record<string, TranslatedLocationPage> = {
           },
           {
             "question": "Hat CA Agency ihren Sitz in Australien?",
-            "answer": "Nein. Unser Hauptsitz ist in Dubai, mit Divisionen in Amsterdam und Delaware. Wir steuern australische Kampagnen remote mit Creators, die in Australien leben, und betreuen Briefing, Verträge, Freigaben und Reporting mit einem Team."
+            "answer": "Nein. Unser Hauptsitz ist in Dubai. Wir steuern australische Kampagnen remote mit Creators, die in Australien leben, und betreuen Briefing, Verträge, Freigaben und Reporting mit einem Team."
           },
           {
             "question": "Wie müssen gesponserte Inhalte in Australien gekennzeichnet werden?",
@@ -1131,7 +1131,7 @@ export const germanMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "Creator-Inhalte aus Sydney haben einen erkennbaren Charakter: Strände und Küste, Fitness und Wellness, Clean Beauty und eine helle Outdoor-Ästhetik, die besonders gut zu Hautpflege und Sonnenpflege passt. Wir bringen Ihre Marke mit Influencern aus Sydney zusammen, deren Follower tatsächlich in der Stadt und ihrer Umgebung leben, von den Eastern Suburbs bis zum Inner West, und prüfen den Standort der Zielgruppe, bevor wir jemanden empfehlen."
           },
           {
-            "text": "Wir sind keine Agentur mit Sitz in Sydney. Unser Hauptsitz ist in Dubai, mit Divisionen in Amsterdam und Delaware, und wir steuern australische Kampagnen remote mit Creators vor Ort. Für Marken bedeutet das: ein Team für Sydney, das übrige Australien und jeden weiteren Markt, in dem Sie aktiv sind, überall mit demselben Reporting."
+            "text": "Wir sind keine Agentur mit Sitz in Sydney. Unser Hauptsitz ist in Dubai, und wir steuern australische Kampagnen remote mit Creators vor Ort. Für Marken bedeutet das: ein Team für Sydney, das übrige Australien und jeden weiteren Markt, in dem Sie aktiv sind, überall mit demselben Reporting."
           },
           {
             "text": "Beauty und Hautpflege sind unsere Kernkategorien, dazu gehören koreanische Beauty-Marken, die in Australien starten. Wir planen vom ersten Briefing an nach den australischen Werberegeln: Gesponserte Inhalte müssen klar gekennzeichnet sein, und für Produkte, die als therapeutische Güter reguliert sind, wozu viele Sonnenschutzmittel gehören, gelten strengere Grenzen für bezahlte Empfehlungen."
@@ -1214,7 +1214,7 @@ export const germanMarketPages: Record<string, TranslatedLocationPage> = {
         "items": [
           {
             "question": "Ist CA Agency eine Influencer-Marketing-Agentur in Sydney?",
-            "answer": "Wir setzen Influencer-Marketing-Kampagnen für Sydney um, haben dort aber keinen Sitz. Unser Hauptsitz ist in Dubai, mit Divisionen in Amsterdam und Delaware. Die Kampagnen werden von einem Team remote gesteuert und von Creators umgesetzt, die in Sydney leben."
+            "answer": "Wir setzen Influencer-Marketing-Kampagnen für Sydney um, haben dort aber keinen Sitz. Unser Hauptsitz ist in Dubai. Die Kampagnen werden von einem Team remote gesteuert und von Creators umgesetzt, die in Sydney leben."
           },
           {
             "question": "Wie finden Sie Influencer aus Sydney für eine Marke?",
@@ -1294,7 +1294,7 @@ export const germanMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "Influencer aus Melbourne bauen häufig loyale, aktive Communities rund um eine klare Haltung auf, ob es um Hautpflegeroutinen, unabhängige Mode oder die Laneway- und Café-Kultur der Stadt geht. Wir bringen Ihre Marke mit Creators zusammen, deren Follower in Melbourne und Umgebung leben und deren Geschmack zu Ihrem Produkt passt, und wir prüfen die Zielgruppendaten, bevor wir jemanden empfehlen."
           },
           {
-            "text": "Wir sind keine Agentur mit Sitz in Melbourne. Unser Hauptsitz ist in Dubai, mit Divisionen in Amsterdam und Delaware, und wir steuern australische Kampagnen remote mit Creators vor Ort. Marken erhalten ein Team für Melbourne, Sydney und jeden weiteren Markt, in dem sie aktiv sind, überall mit demselben Reporting."
+            "text": "Wir sind keine Agentur mit Sitz in Melbourne. Unser Hauptsitz ist in Dubai, und wir steuern australische Kampagnen remote mit Creators vor Ort. Marken erhalten ein Team für Melbourne, Sydney und jeden weiteren Markt, in dem sie aktiv sind, überall mit demselben Reporting."
           },
           {
             "text": "Für Beauty- und Hautpflegemarken, darunter koreanische Beauty-Marken, die in Australien starten, übernehmen Creator-Kampagnen oft die Aufgabe, die früher die Beauty-PR in Melbourne hatte: Produkte in vertrauenswürdige Hände und vor das richtige Publikum zu bringen. Wir verankern die australischen Kennzeichnungsregeln in jedem Briefing, einschließlich der strengeren Regeln für therapeutische Güter wie viele Sonnenschutzmittel."
@@ -1377,7 +1377,7 @@ export const germanMarketPages: Record<string, TranslatedLocationPage> = {
         "items": [
           {
             "question": "Ist CA Agency eine Influencer-Agentur in Melbourne?",
-            "answer": "Wir setzen Influencer-Marketing-Kampagnen für Melbourne um, haben dort aber keinen Sitz. Unser Hauptsitz ist in Dubai, mit Divisionen in Amsterdam und Delaware. Die Kampagnen werden von einem Team remote gesteuert und von Creators umgesetzt, die in Melbourne leben."
+            "answer": "Wir setzen Influencer-Marketing-Kampagnen für Melbourne um, haben dort aber keinen Sitz. Unser Hauptsitz ist in Dubai. Die Kampagnen werden von einem Team remote gesteuert und von Creators umgesetzt, die in Melbourne leben."
           },
           {
             "question": "Wie unterscheidet sich Influencer Marketing in Melbourne von Sydney?",
@@ -1412,7 +1412,7 @@ export const germanMarketPages: Record<string, TranslatedLocationPage> = {
   "europe": {
     "path": "/influencer-marketing-europe",
     "title": "Influencer Marketing in Europa | CA Agency",
-    "description": "Agentur für Europa: Creator-Kampagnen in Deutschland, Frankreich, der Schweiz, den nordischen Ländern und UK, gesteuert von unserer Division in Amsterdam.",
+    "description": "Agentur für Europa: Creator-Kampagnen in Deutschland, Frankreich, der Schweiz, den nordischen Ländern und UK, gesteuert von unserem Hauptsitz in Dubai.",
     "ogImage": "/images/site/og/influencer-marketing-europe-v1.jpg",
     "areaServed": [
       {
@@ -1455,7 +1455,7 @@ export const germanMarketPages: Record<string, TranslatedLocationPage> = {
     "content": {
       "hero": {
         "title": "Influencer Marketing Agentur\nfür Europa",
-        "subtitle": "CA Agency ist eine Influencer-Marketing-Agentur für Europa. Von unserer Europa-Division in Amsterdam aus setzen wir Creator-Kampagnen für Beauty- und Hautpflegemarken in Deutschland, Frankreich, der Schweiz, den nordischen Ländern und Großbritannien um.",
+        "subtitle": "CA Agency ist eine Influencer-Marketing-Agentur für Europa. Von unserem Hauptsitz in Dubai aus setzen wir Creator-Kampagnen für Beauty- und Hautpflegemarken in Deutschland, Frankreich, der Schweiz, den nordischen Ländern und Großbritannien um.",
         "primaryButtonLabel": "Jetzt starten",
         "primaryButtonHref": "/contact",
         "secondaryButtonLabel": "Unsere Arbeit ansehen",
@@ -1486,7 +1486,7 @@ export const germanMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "Europa ist nicht ein Markt. Eine Kampagne, die in Berlin funktioniert, braucht in Paris, Zürich oder Stockholm andere Creators, eine andere Sprache und eine andere Tonalität. Als Full-Service-Influencer-Marketing-Agentur für Europa plant CA Agency jedes Land nach seinen eigenen Regeln und steuert die gesamte Kampagne dennoch mit einem Team, einem Briefing und einem Report."
           },
           {
-            "text": "Unsere Europa-Division arbeitet von Amsterdam aus, neben unserem Hauptsitz in Dubai und unserer Nordamerika-Division in Delaware. So können wir Creators über Zeitzonen und Sprachen hinweg koordinieren, Verträge und Nutzungsrechte je Land regeln und die Werbekennzeichnung in jedem Markt, den wir aktivieren, an den lokalen Verbraucherregeln ausrichten."
+            "text": "Unser Team arbeitet von unserem Hauptsitz in Dubai aus. So können wir Creators über Zeitzonen und Sprachen hinweg koordinieren, Verträge und Nutzungsrechte je Land regeln und die Werbekennzeichnung in jedem Markt, den wir aktivieren, an den lokalen Verbraucherregeln ausrichten."
           },
           {
             "text": "Wir arbeiten vor allem mit Beauty-, Hautpflege- und Lifestyle-Marken, darunter koreanische Beauty-Marken, die zum ersten Mal nach Europa kommen. Ob Sie deutschsprachige TikTok-Inhalte, französische Instagram-Creators oder englischsprachige Reichweite in den nordischen Ländern brauchen: Wir stellen den Creator-Mix nach Ihren Zielen zusammen und werten jede Aktivierung anhand klarer KPIs aus."
@@ -1620,7 +1620,7 @@ export const germanMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "Frankreich reguliert Creator-Marketing außerdem strenger als die meisten Länder. Seit dem Gesetz vom 9. Juni 2023 über kommerzielle Einflussnahme müssen bezahlte Inhalte einen klaren Hinweis „Publicité“ oder „Collaboration commerciale“ tragen, und einige Produktkategorien unterliegen Beschränkungen. Wir briefen die Creators zu diesen Regeln und prüfen jeden Beitrag, bevor er online geht."
           },
           {
-            "text": "Von unserer Europa-Division in Amsterdam aus übernehmen wir Creator-Auswahl, Verträge, Content-Freigaben, Nutzungsrechte und Reporting. Ihr Team hat damit einen Ansprechpartner für Frankreich und für jeden Nachbarmarkt, den Sie später ergänzen."
+            "text": "Von unserem Hauptsitz in Dubai aus übernehmen wir Creator-Auswahl, Verträge, Content-Freigaben, Nutzungsrechte und Reporting. Ihr Team hat damit einen Ansprechpartner für Frankreich und für jeden Nachbarmarkt, den Sie später ergänzen."
           }
         ]
       },
@@ -1763,7 +1763,7 @@ export const germanMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "Jedes nordische Land hat seine eigene Sprache und seine eigenen Creators, und ein schwedischer Creator erreicht nicht automatisch Norwegen oder Finnland. Wir planen Stockholm, Oslo, Helsinki und Kopenhagen als getrennte Zielgruppen, entscheiden je Markt zwischen Inhalten in der Landessprache und auf Englisch und sorgen dafür, dass Werbung im Einklang mit den Verbraucherregeln des jeweiligen Landes klar gekennzeichnet ist."
           },
           {
-            "text": "Nordische Verbraucher achten auf Inhaltsstoffe, Nachhaltigkeit und Transparenz. Das macht die Region zu einem guten Umfeld für Hautpflege und Clean Beauty. Von unserer Europa-Division in Amsterdam aus betreuen wir Creators, Verträge, Freigaben und Reporting für ein nordisches Land oder für alle vier."
+            "text": "Nordische Verbraucher achten auf Inhaltsstoffe, Nachhaltigkeit und Transparenz. Das macht die Region zu einem guten Umfeld für Hautpflege und Clean Beauty. Von unserem Hauptsitz in Dubai aus betreuen wir Creators, Verträge, Freigaben und Reporting für ein nordisches Land oder für alle vier."
           }
         ]
       },

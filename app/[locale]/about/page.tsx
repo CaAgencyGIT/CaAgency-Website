@@ -42,8 +42,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const OFFICES = [
   { divisionKey: 'hqDivision', city: 'Dubai' },
-  { divisionKey: 'usDivision', city: 'Wilmington' },
-  { divisionKey: 'nlDivision', city: 'Amsterdam' },
 ] as const
 
 // About page (Oct 2026, after scooperz.com/about-us, shorter and in the CA
@@ -178,12 +176,6 @@ export default async function AboutPage({ params }: Props) {
             <div>
               <strong>{t('statDailyValue')}</strong>
               <span>{t('statDaily')}</span>
-            </div>
-            <div>
-              <strong>
-                <CountUp value={3} duration={1000} />
-              </strong>
-              <span>{t('statOffices')}</span>
             </div>
           </ScrollReveal>
         </div>

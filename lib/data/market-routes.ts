@@ -45,7 +45,7 @@ export const marketRoutes = {
     contentKey: 'location-europe',
     title: 'Influencer Marketing Agency Europe | CA Agency',
     description:
-      'One influencer marketing agency for Europe: creator campaigns in Germany, France, Switzerland, the Nordics and the UK, run from our Amsterdam division.',
+      'One influencer marketing agency for Europe: creator campaigns in Germany, France, Switzerland, the Nordics and the UK, run by one team from our Dubai HQ.',
     ogImage: '/images/site/og/influencer-marketing-europe-v1.jpg',
     areaServed: ['Germany', 'France', 'Switzerland', 'Sweden', 'Norway', 'Finland', 'Denmark', 'Netherlands', 'United Kingdom'].map(country),
   },

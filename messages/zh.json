@@ -62,7 +62,7 @@
     "faq": "常见问题"
   },
   "footer": {
-    "departments": "业务部门",
+    "departments": "市场",
     "tagline": "代表塑造当今媒体的顶尖达人",
     "info": "菜单",
     "moreInfo": "更多信息",
@@ -76,11 +76,9 @@
     "privacyPolicy": "隐私政策",
     "description": "CA Agency 是领先的全方位达人管理与营销机构，通过策略、制作和以效果为导向的营销活动连接品牌与创作者。",
     "address": "Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, 阿拉伯联合酋长国",
-    "usBranchLabel": "美国分公司",
     "registrationNo": "注册号：2417532.01"
   },
   "europeanCampaigns": {
-    "amsterdam": "计划在多个国家推出产品？请将目标市场、语言和上市日期整理成一份简报，发给阿姆斯特丹团队。",
     "heading": "按市场规划营销活动",
     "germany": "将德语活动拓展到奥地利之前，先核实每位创作者的受众中有多少人居住在德国。",
     "france": "在法国推出护肤品时，向创作者提供产品的法语名称，以及能向当地消费者发货的零售商链接。",
@@ -91,8 +89,6 @@
   "locations": {
     "northAmerica": "北美",
     "officeDubai": "迪拜，阿联酋",
-    "officeDelaware": "特拉华州，美国",
-    "officeAmsterdam": "阿姆斯特丹，荷兰",
     "europe": "欧洲",
     "middleEast": "中东",
     "dubai": "迪拜",
@@ -155,10 +151,9 @@
     "panelText": "因此，我们从创作者出发，而不是从粉丝数出发。我们把品牌与其受众已经在关注的人相连，并在内部负责策略、内容和报告。",
     "stripLabel": "CA Agency 创作者的营销活动画面",
     "officesTitle": "立足迪拜，服务全球",
-    "officesText": "依托迪拜总部以及美国和荷兰的分公司，我们与北美、欧洲、中东和亚洲的创作者和品牌合作。",
+    "officesText": "依托迪拜总部，我们与北美、欧洲、中东和亚洲的创作者和品牌合作。",
     "statFounded": "创立于迪拜",
     "statCampaigns": "创作者营销活动",
-    "statOffices": "所在地",
     "closingTitle": "我们每天与创作者共事，所以始终与他们保持紧密联系。",
     "closingButton": "与我们合作",
     "title": "关于我们，网红营销专家",
@@ -182,7 +177,7 @@
     "story2Title": "我们的热爱",
     "story2Text": "美妆、护肤，以及赋予它们生命的人。我们着迷于一位创作者如何改变人们看待一款产品的方式，也以同样的用心长期经营每一位达人的事业。",
     "story3Title": "我们的不同",
-    "story3Text": "一个团队，全程负责。达人管理、营销策略、内容制作与数据报告都在同一屋檐下完成，团队遍布迪拜、美国与荷兰。品牌获得一位真正了解创作者的伙伴；创作者获得一家与他们共同建设、而非围绕他们运作的机构。"
+    "story3Text": "一个团队，全程负责。达人管理、营销策略、内容制作与数据报告都在同一屋檐下完成，立足迪拜，连接全球创作者网络。品牌获得一位真正了解创作者的伙伴；创作者获得一家与他们共同建设、而非围绕他们运作的机构。"
   },
   "talents": {
     "eyebrow": "CA AGENCY",
@@ -309,14 +304,8 @@
     "findOnMaps": "在 Google 地图上查找我们",
     "openInMaps": "在地图中打开",
     "mapTitle": "地图：CA Agency 位于迪拜 Meydan Grandstand 的总部",
-    "usOfficeLabel": "CA Agency 美国分公司",
-    "usDivision": "美国 — 北美事业部",
-    "usMapTitle": "地图：CA Agency 位于特拉华州威尔明顿 Orange Street 的美国办公室",
-    "nlOfficeLabel": "CA Agency 欧洲分公司",
-    "nlDivision": "荷兰 — 欧洲事业部",
-    "nlMapTitle": "地图：CA Agency 位于荷兰阿姆斯特丹 Johan Huizingalaan（B. Amsterdam）的欧洲办公室",
-    "mapHeading": "从迪拜到欧洲和美国",
-    "mapIntro": "CA Agency 起步于迪拜，我们的全球事业部设在这里。欧洲事业部位于荷兰阿姆斯特丹，北美事业部位于特拉华州威尔明顿。选择一个办公室查看详情，或在上方给我们留言。"
+    "mapHeading": "在迪拜找到我们",
+    "mapIntro": "CA Agency 总部位于阿联酋迪拜。选择办公室查看详情，或在上方给我们留言。"
   },
   "contactForm": {
     "thankYou": "谢谢！",

@@ -24,7 +24,7 @@ export const europePageDefaults: LocationPageContent = {
   hero: {
     title: 'Influencer Marketing\nAgency Europe',
     subtitle:
-      'CA Agency is an influencer marketing agency for Europe, running creator campaigns for beauty and skincare brands across Germany, France, Switzerland, the Nordics, and the UK from our Europe Division in Amsterdam.',
+      'CA Agency is an influencer marketing agency for Europe, running creator campaigns for beauty and skincare brands across Germany, France, Switzerland, the Nordics, and the UK from our Dubai headquarters.',
     ...buttons,
   },
   stats: agencyStats('Europe'),
@@ -35,7 +35,7 @@ export const europePageDefaults: LocationPageContent = {
         text: 'Europe is not one market. A campaign that works in Berlin needs a different creator, language, and tone in Paris, Zurich, or Stockholm. As a full-service influencer marketing agency for Europe, CA Agency plans each country on its own terms and still runs the whole campaign through one team, one brief, and one report.',
       },
       {
-        text: 'Our Europe Division works from Amsterdam, alongside our headquarters in Dubai and our North America Division in Delaware. That lets us coordinate creators across time zones and languages, handle contracts and usage rights per country, and keep advertising disclosure in line with local consumer rules in every market we activate.',
+        text: 'Our team works from our headquarters in Dubai. That lets us coordinate creators across time zones and languages, handle contracts and usage rights per country, and keep advertising disclosure in line with local consumer rules in every market we activate.',
       },
       {
         text: 'We work mainly with beauty, skincare, and lifestyle brands, including Korean beauty brands entering Europe for the first time. Whether you need German-language TikTok content, French Instagram creators, or English-language reach across the Nordics, we build the creator mix around your goals and report every activation against clear KPIs.',
@@ -119,7 +119,7 @@ export const germanyPageDefaults: LocationPageContent = {
         text: 'Germany is the largest consumer market in the European Union, and German audiences expect content in their own language from creators they already trust. CA Agency plans influencer campaigns for Germany with German-speaking creators, so your product is explained the way a German customer would ask about it.',
       },
       {
-        text: 'German consumers read ingredient lists, compare reviews, and reward honest, detailed content over hype. We match your brand with creators whose audience, niche, and tone fit that expectation, then manage briefing, contracts, content approvals, and usage rights from our Europe Division in Amsterdam.',
+        text: 'German consumers read ingredient lists, compare reviews, and reward honest, detailed content over hype. We match your brand with creators whose audience, niche, and tone fit that expectation, then manage briefing, contracts, content approvals, and usage rights from our Dubai headquarters.',
       },
       {
         text: 'Because German is shared with Austria and most of Switzerland, one well-planned campaign can reach the whole DACH region. We adapt the creator mix and the details that differ per country, and report results for each market separately.',
@@ -196,7 +196,7 @@ export const francePageDefaults: LocationPageContent = {
         text: 'France also regulates creator marketing more closely than most countries. Since the law of 9 June 2023 on commercial influence, paid content must carry a clear "Publicité" or "Collaboration commerciale" label, and some product categories are restricted. We brief creators on these rules and review every post before it goes live.',
       },
       {
-        text: 'From our Europe Division in Amsterdam we handle creator selection, contracts, content approvals, usage rights, and reporting, so your team gets one point of contact for France and for any neighbouring market you add later.',
+        text: 'From our headquarters in Dubai we handle creator selection, contracts, content approvals, usage rights, and reporting, so your team gets one point of contact for France and for any neighbouring market you add later.',
       },
     ],
   },
@@ -269,7 +269,7 @@ export const switzerlandPageDefaults: LocationPageContent = {
         text: 'Swiss consumers value quality and discretion and respond to creators who feel local rather than imported. We select creators whose followers are actually in Switzerland, check audience data before we recommend anyone, and keep advertising clearly labelled in line with Swiss fairness rules.',
       },
       {
-        text: 'Because Switzerland shares languages with Germany, Austria, and France, a Swiss campaign can stand alone or sit inside a wider DACH or European plan. Our Europe Division in Amsterdam manages creators, contracts, approvals, and reporting through one team.',
+        text: 'Because Switzerland shares languages with Germany, Austria, and France, a Swiss campaign can stand alone or sit inside a wider DACH or European plan. Our Dubai team manages creators, contracts, approvals, and reporting through one team.',
       },
     ],
   },
@@ -338,7 +338,7 @@ export const nordicsPageDefaults: LocationPageContent = {
         text: 'Each Nordic country has its own language and its own creators, and a Swedish creator does not automatically reach Norway or Finland. We plan Stockholm, Oslo, Helsinki, and Copenhagen as separate audiences, choose between local-language and English content per market, and keep advertising clearly marked in line with each country’s consumer rules.',
       },
       {
-        text: 'Nordic consumers care about ingredients, sustainability, and transparency, which makes the region a good fit for skincare and clean beauty. From our Europe Division in Amsterdam we manage creators, contracts, approvals, and reporting for one Nordic country or all four.',
+        text: 'Nordic consumers care about ingredients, sustainability, and transparency, which makes the region a good fit for skincare and clean beauty. From our headquarters in Dubai we manage creators, contracts, approvals, and reporting for one Nordic country or all four.',
       },
     ],
   },
@@ -422,7 +422,7 @@ export const australiaFaq: NonNullable<LocationPageContent['faq']> = {
     },
     {
       question: 'Is CA Agency based in Australia?',
-      answer: 'No. Our headquarters are in Dubai, with divisions in Amsterdam and Delaware. We run Australian campaigns remotely with creators who live in Australia, and manage briefing, contracts, approvals, and reporting through one team.',
+      answer: 'No. Our headquarters are in Dubai. We run Australian campaigns remotely with creators who live in Australia, and manage briefing, contracts, approvals, and reporting through one team.',
     },
     {
       question: 'How does sponsored content need to be disclosed in Australia?',

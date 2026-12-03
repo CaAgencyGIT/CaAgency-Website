@@ -93,7 +93,7 @@ export default function Footer({
   ]
 
   // Location pages for SEO
-  // Footer Locations (Oct 2026): the three offices, each linking to the
+  // Footer Locations (Oct 2026): the Dubai office, linking to the
   // office map on the contact page. Market pages stay live and in the sitemap.
   // Departments (Oct 2026): the four regions, same targets as the homepage.
   const departmentItems = [
@@ -104,8 +104,6 @@ export default function Footer({
   ]
   const locationMenuItems = [
     { label: tLocations('officeDubai'), href: '/contact#dubai' },
-    { label: tLocations('officeDelaware'), href: '/contact#wilmington' },
-    { label: tLocations('officeAmsterdam'), href: '/contact#amsterdam' },
   ]
 
   return (
