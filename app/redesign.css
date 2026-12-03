@@ -229,7 +229,7 @@
   .rd-footer-social-icon svg { width: 16px; height: 16px; fill: currentColor; }
   .rd-footer-social-icon:hover { background: #fff; border-color: #fff; color: #0e0e0e; }
   .rd-footer-social-contact { margin-inline-start: 12px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; }
-  .rd-footer-links { display: grid; grid-template-columns: 0.9fr 1fr 1fr 1.4fr; gap: 40px; }
+  .rd-footer-links { display: grid; grid-template-columns: 0.9fr 1fr 1.4fr; gap: 40px; }
   .rd-footer-locations { columns: 1; }
   .rd-footer-locations a { break-inside: avoid; }
   .rd-footer-contact { display: flex; flex-direction: column; gap: 18px; margin: 0; }

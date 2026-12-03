@@ -66,7 +66,6 @@
     "tagline": "오늘의 미디어를 이끄는 최정상 탤런트를 대표합니다",
     "info": "메뉴",
     "moreInfo": "추가 정보",
-    "locations": "위치",
     "contact": "연락처",
     "followUs": "팔로우",
     "contactUs": "문의하기",
@@ -88,7 +87,6 @@
   },
   "locations": {
     "northAmerica": "북미",
-    "officeDubai": "두바이, UAE",
     "europe": "유럽",
     "middleEast": "중동",
     "dubai": "두바이",

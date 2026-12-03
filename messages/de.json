@@ -66,7 +66,6 @@
     "tagline": "Wir vertreten Top-Talente, die die Medien von heute prägen",
     "info": "Menü",
     "moreInfo": "Weitere Infos",
-    "locations": "Standorte",
     "contact": "Kontakt",
     "followUs": "Folgen Sie uns",
     "contactUs": "Kontakt aufnehmen",
@@ -88,7 +87,6 @@
   },
   "locations": {
     "northAmerica": "Nordamerika",
-    "officeDubai": "Dubai, VAE",
     "europe": "Europa",
     "middleEast": "Naher Osten",
     "dubai": "Dubai",
