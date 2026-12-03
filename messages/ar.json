@@ -66,7 +66,6 @@
     "tagline": "نمثّل نخبة المواهب التي تصنع إعلام اليوم",
     "info": "القائمة",
     "moreInfo": "معلومات إضافية",
-    "locations": "المواقع",
     "contact": "التواصل",
     "followUs": "تابعنا",
     "contactUs": "تواصل معنا",
@@ -88,7 +87,6 @@
   },
   "locations": {
     "northAmerica": "أمريكا الشمالية",
-    "officeDubai": "دبي، الإمارات",
     "europe": "أوروبا",
     "middleEast": "الشرق الأوسط",
     "dubai": "دبي",

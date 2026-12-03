@@ -66,7 +66,6 @@
     "tagline": "Nous représentons des talents de premier plan qui façonnent les médias d’aujourd’hui",
     "info": "Menu",
     "moreInfo": "Informations",
-    "locations": "Implantations",
     "contact": "Contact",
     "followUs": "Suivez-nous",
     "contactUs": "Contactez-nous",
@@ -88,7 +87,6 @@
   },
   "locations": {
     "northAmerica": "Amérique du Nord",
-    "officeDubai": "Dubaï, EAU",
     "europe": "Europe",
     "middleEast": "Moyen-Orient",
     "dubai": "Dubaï",

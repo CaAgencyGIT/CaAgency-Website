@@ -93,17 +93,13 @@ export default function Footer({
   ]
 
   // Location pages for SEO
-  // Footer Locations (Oct 2026): the Dubai office, linking to the
-  // office map on the contact page. Market pages stay live and in the sitemap.
+  // The footer has no Locations column (3 Dec 2026). Market pages stay live and in the sitemap.
   // Departments (Oct 2026): the four regions, same targets as the homepage.
   const departmentItems = [
     { label: tLocations('northAmerica'), href: '/influencer-marketing-usa' },
     { label: tLocations('europe'), href: '/influencer-marketing-europe' },
     { label: tLocations('middleEast'), href: '/influencer-marketing-dubai' },
     { label: tLocations('asia'), href: '/influencer-marketing-asia' },
-  ]
-  const locationMenuItems = [
-    { label: tLocations('officeDubai'), href: '/contact#dubai' },
   ]
 
   return (
@@ -138,16 +134,6 @@ export default function Footer({
             <nav aria-label={t('info')}>
               {infoMenuItems.map((item) => (
                 <Link key={item.href} href={localizeHref(item.href, locale)} prefetch={false}>
-                  {item.label}
-                </Link>
-              ))}
-            </nav>
-          </div>
-          <div>
-            <h3>{t('locations')}</h3>
-            <nav aria-label="Location pages" className="rd-footer-locations">
-              {locationMenuItems.map((item) => (
-                <Link key={item.label} href={localizeHref(item.href, locale)} prefetch={false}>
                   {item.label}
                 </Link>
               ))}
