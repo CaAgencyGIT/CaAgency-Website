@@ -41,27 +41,6 @@ const OFFICES = [
     // Hotel) at a closer zoom, so the HQ map shows Meydan rather than desert.
     ...mapsUrls('Meydan Grandstand, Meydan Road, Nad Al Sheba, Dubai', '25.1553,55.2999', 15),
   },
-  {
-    labelKey: 'usOfficeLabel',
-    divisionKey: 'usDivision',
-    mapTitleKey: 'usMapTitle',
-    city: 'Wilmington',
-    lon: -75.55,
-    lat: 39.74,
-    lines: ['Corporation Trust Center,', 'Orange Street,', 'Wilmington, DE 19801,', 'United States'],
-    // Street number only in the map query, so the pin lands on the building.
-    ...mapsUrls('Corporation Trust Center, 1209 N Orange St, Wilmington, DE 19801, United States', 'Corporation Trust Wilmington DE'),
-  },
-  {
-    labelKey: 'nlOfficeLabel',
-    divisionKey: 'nlDivision',
-    mapTitleKey: 'nlMapTitle',
-    city: 'Amsterdam',
-    lon: 4.83,
-    lat: 52.35,
-    lines: ['B. Amsterdam,', 'Johan Huizingalaan 763A,', '1066 VH Amsterdam,', 'The Netherlands'],
-    ...mapsUrls('B. Amsterdam, Johan Huizingalaan 763A, 1066 VH Amsterdam, Netherlands', 'Johan Huizingalaan 763A, 1066 VH Amsterdam, Netherlands'),
-  },
 ] as const
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -189,7 +168,7 @@ export default async function ContactPage({ params }: Props) {
         }))}
       />
 
-      {/* Office blocks with embedded maps: Dubai HQ (July 2026 R15), USA and the Netherlands (Oct 2026) */}
+      {/* Office blocks with embedded maps: Dubai HQ */}
       <section className="bg-background-soft pt-[80px] pb-[100px] mobile:pt-[36px] mobile:pb-[48px] px-section-x">
         <div className="max-w-container mx-auto">
           <div className="max-w-[850px] mx-auto flex flex-col gap-8 mobile:gap-4">

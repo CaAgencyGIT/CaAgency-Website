@@ -150,7 +150,7 @@ export const germanLocationPages = {
             text: 'Schweizer Konsumentinnen und Konsumenten legen Wert auf Qualität und Zurückhaltung und reagieren auf Creators, die lokal wirken. Wir wählen Creators aus, deren Follower tatsächlich in der Schweiz leben, prüfen die Zielgruppendaten vor jeder Empfehlung und achten auf eine klare Werbekennzeichnung nach den Schweizer Lauterkeitsregeln.',
           },
           {
-            text: 'Weil die Schweiz ihre Sprachen mit Deutschland, Österreich und Frankreich teilt, kann eine Schweizer Kampagne für sich stehen oder Teil eines DACH- oder Europa-Plans sein. Unsere Europa-Division in Amsterdam betreut Creators, Verträge, Freigaben und Reporting aus einer Hand.',
+            text: 'Weil die Schweiz ihre Sprachen mit Deutschland, Österreich und Frankreich teilt, kann eine Schweizer Kampagne für sich stehen oder Teil eines DACH- oder Europa-Plans sein. Unser Team in Dubai betreut Creators, Verträge, Freigaben und Reporting aus einer Hand.',
           },
         ],
       },

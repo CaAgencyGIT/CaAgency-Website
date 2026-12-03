@@ -1059,7 +1059,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
           },
           {
             "question": "CA Agency est-elle basée en Australie ?",
-            "answer": "Non. Notre siège se trouve à Dubaï, avec des divisions à Amsterdam et dans le Delaware. Nous menons les campagnes australiennes à distance avec des créateurs qui vivent en Australie, et une seule équipe gère le briefing, les contrats, les validations et le reporting."
+            "answer": "Non. Notre siège se trouve à Dubaï. Nous menons les campagnes australiennes à distance avec des créateurs qui vivent en Australie, et une seule équipe gère le briefing, les contrats, les validations et le reporting."
           },
           {
             "question": "Comment les contenus sponsorisés doivent-ils être signalés en Australie ?",
@@ -1131,7 +1131,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "Les contenus des créateurs de Sydney ont un caractère reconnaissable : plages et littoral, fitness et bien-être, clean beauty et une esthétique lumineuse, en extérieur, qui convient particulièrement bien aux soins de la peau et aux soins solaires. Nous associons votre marque à des influenceurs de Sydney dont les abonnés vivent réellement dans la ville et ses environs, des banlieues est à l'Inner West, et nous vérifions la localisation de l'audience avant toute recommandation."
           },
           {
-            "text": "Nous ne sommes pas une agence basée à Sydney. Notre siège se trouve à Dubaï, avec des divisions à Amsterdam et dans le Delaware, et nous menons les campagnes australiennes à distance avec des créateurs sur place. Pour les marques, cela signifie une seule équipe pour Sydney, le reste de l'Australie et tout autre marché où vous êtes présent, avec le même reporting partout."
+            "text": "Nous ne sommes pas une agence basée à Sydney. Notre siège se trouve à Dubaï, et nous menons les campagnes australiennes à distance avec des créateurs sur place. Pour les marques, cela signifie une seule équipe pour Sydney, le reste de l'Australie et tout autre marché où vous êtes présent, avec le même reporting partout."
           },
           {
             "text": "La beauté et les soins de la peau sont nos catégories principales, y compris les marques de beauté coréennes qui se lancent en Australie. Nous tenons compte des règles publicitaires australiennes dès le premier brief : les contenus sponsorisés doivent être clairement signalés, et les produits réglementés comme produits thérapeutiques, ce qui inclut de nombreuses protections solaires, sont soumis à des limites plus strictes en matière de recommandations rémunérées."
@@ -1214,7 +1214,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
         "items": [
           {
             "question": "CA Agency est-elle une agence de marketing d'influence à Sydney ?",
-            "answer": "Nous menons des campagnes de marketing d'influence pour Sydney, mais nous n'y sommes pas basés. Notre siège se trouve à Dubaï, avec des divisions à Amsterdam et dans le Delaware. Les campagnes sont gérées à distance par une seule équipe et réalisées par des créateurs qui vivent à Sydney."
+            "answer": "Nous menons des campagnes de marketing d'influence pour Sydney, mais nous n'y sommes pas basés. Notre siège se trouve à Dubaï. Les campagnes sont gérées à distance par une seule équipe et réalisées par des créateurs qui vivent à Sydney."
           },
           {
             "question": "Comment trouvez-vous des influenceurs de Sydney pour une marque ?",
@@ -1294,7 +1294,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "Les influenceurs de Melbourne ont tendance à fédérer des communautés fidèles et engagées autour d'un point de vue clair, qu'il s'agisse de routines de soins de la peau, de mode indépendante ou de la culture des ruelles et des cafés de la ville. Nous associons votre marque à des créateurs dont les abonnés vivent à Melbourne et dans ses environs et dont le goût correspond à votre produit, et nous vérifions les données d'audience avant toute recommandation."
           },
           {
-            "text": "Nous ne sommes pas une agence basée à Melbourne. Notre siège se trouve à Dubaï, avec des divisions à Amsterdam et dans le Delaware, et nous menons les campagnes australiennes à distance avec des créateurs sur place. Les marques disposent d'une seule équipe pour Melbourne, Sydney et tous les autres marchés où elles sont présentes, avec le même reporting partout."
+            "text": "Nous ne sommes pas une agence basée à Melbourne. Notre siège se trouve à Dubaï, et nous menons les campagnes australiennes à distance avec des créateurs sur place. Les marques disposent d'une seule équipe pour Melbourne, Sydney et tous les autres marchés où elles sont présentes, avec le même reporting partout."
           },
           {
             "text": "Pour les marques de beauté et de soins de la peau, y compris les marques de beauté coréennes qui arrivent en Australie, les campagnes avec des créateurs font souvent le travail qu'assuraient traditionnellement les relations publiques beauté à Melbourne : mettre le produit entre des mains de confiance et devant la bonne audience. Nous intégrons les règles australiennes de mention publicitaire dans chaque brief, y compris les règles plus strictes applicables aux produits thérapeutiques, dont de nombreuses protections solaires."
@@ -1377,7 +1377,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
         "items": [
           {
             "question": "CA Agency est-elle une agence d'influence à Melbourne ?",
-            "answer": "Nous menons des campagnes de marketing d'influence pour Melbourne, mais nous n'y sommes pas basés. Notre siège se trouve à Dubaï, avec des divisions à Amsterdam et dans le Delaware. Les campagnes sont gérées à distance par une seule équipe et réalisées par des créateurs qui vivent à Melbourne."
+            "answer": "Nous menons des campagnes de marketing d'influence pour Melbourne, mais nous n'y sommes pas basés. Notre siège se trouve à Dubaï. Les campagnes sont gérées à distance par une seule équipe et réalisées par des créateurs qui vivent à Melbourne."
           },
           {
             "question": "En quoi le marketing d'influence à Melbourne diffère-t-il de celui de Sydney ?",
@@ -1412,7 +1412,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
   "europe": {
     "path": "/influencer-marketing-europe",
     "title": "Marketing d'influence en Europe | CA Agency",
-    "description": "Une seule agence d'influence pour l'Europe : campagnes en Allemagne, France, Suisse, pays nordiques et Royaume-Uni, depuis notre division d'Amsterdam.",
+    "description": "Une seule agence d'influence pour l'Europe : campagnes en Allemagne, France, Suisse, pays nordiques et Royaume-Uni, depuis notre siège à Dubaï.",
     "ogImage": "/images/site/og/influencer-marketing-europe-v1.jpg",
     "areaServed": [
       {
@@ -1455,7 +1455,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
     "content": {
       "hero": {
         "title": "Agence de marketing d'influence\npour l'Europe",
-        "subtitle": "CA Agency est une agence de marketing d'influence pour l'Europe. Depuis notre division Europe à Amsterdam, nous menons des campagnes avec des créateurs pour les marques de beauté et de soins de la peau en Allemagne, en France, en Suisse, dans les pays nordiques et au Royaume-Uni.",
+        "subtitle": "CA Agency est une agence de marketing d'influence pour l'Europe. Depuis notre siège à Dubaï, nous menons des campagnes avec des créateurs pour les marques de beauté et de soins de la peau en Allemagne, en France, en Suisse, dans les pays nordiques et au Royaume-Uni.",
         "primaryButtonLabel": "Commencer",
         "primaryButtonHref": "/contact",
         "secondaryButtonLabel": "Voir nos réalisations",
@@ -1486,7 +1486,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "L'Europe n'est pas un marché unique. Une campagne qui fonctionne à Berlin demande un autre créateur, une autre langue et un autre ton à Paris, Zurich ou Stockholm. Agence de marketing d'influence full-service pour l'Europe, CA Agency aborde chaque pays selon ses spécificités tout en pilotant l'ensemble de la campagne avec une seule équipe, un seul brief et un seul rapport."
           },
           {
-            "text": "Notre division Europe travaille depuis Amsterdam, aux côtés de notre siège à Dubaï et de notre division Amérique du Nord dans le Delaware. Cela nous permet de coordonner des créateurs sur plusieurs fuseaux horaires et dans plusieurs langues, de gérer les contrats et les droits d'utilisation pays par pays et de veiller à ce que la mention publicitaire respecte les règles locales en matière de consommation dans chaque marché que nous activons."
+            "text": "Notre équipe travaille depuis notre siège à Dubaï. Cela nous permet de coordonner des créateurs sur plusieurs fuseaux horaires et dans plusieurs langues, de gérer les contrats et les droits d'utilisation pays par pays et de veiller à ce que la mention publicitaire respecte les règles locales en matière de consommation dans chaque marché que nous activons."
           },
           {
             "text": "Nous travaillons principalement avec des marques de beauté, de soins de la peau et de lifestyle, y compris des marques de beauté coréennes qui arrivent en Europe pour la première fois. Que vous ayez besoin de contenus TikTok en allemand, de créateurs Instagram français ou d'une portée en anglais dans les pays nordiques, nous composons la sélection de créateurs en fonction de vos objectifs et mesurons chaque activation à l'aide de KPI clairs."
@@ -1625,7 +1625,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "L'Allemagne est le plus grand marché de consommation de l'Union européenne, et le public allemand attend des contenus dans sa langue, de la part de créateurs en qui il a déjà confiance. CA Agency conçoit des campagnes d'influence pour l'Allemagne avec des créateurs germanophones, afin que votre produit soit expliqué comme un client allemand poserait la question."
           },
           {
-            "text": "Les consommateurs allemands lisent les listes d'ingrédients, comparent les avis et préfèrent des contenus honnêtes et détaillés aux effets d'annonce. Nous associons votre marque à des créateurs dont l'audience, la niche et le ton répondent à cette attente, puis nous gérons le briefing, les contrats, la validation des contenus et les droits d'utilisation depuis notre division Europe à Amsterdam."
+            "text": "Les consommateurs allemands lisent les listes d'ingrédients, comparent les avis et préfèrent des contenus honnêtes et détaillés aux effets d'annonce. Nous associons votre marque à des créateurs dont l'audience, la niche et le ton répondent à cette attente, puis nous gérons le briefing, les contrats, la validation des contenus et les droits d'utilisation Depuis notre siège à Dubaï."
           },
           {
             "text": "L'allemand étant partagé avec l'Autriche et la majeure partie de la Suisse, une seule campagne bien préparée peut toucher toute la région DACH. Nous adaptons la sélection de créateurs et les détails qui diffèrent d'un pays à l'autre, et présentons les résultats séparément pour chaque marché."
@@ -1759,7 +1759,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "Les consommateurs suisses apprécient la qualité et la discrétion et sont sensibles aux créateurs qui leur paraissent locaux plutôt qu'importés. Nous sélectionnons des créateurs dont les abonnés se trouvent réellement en Suisse, vérifions les données d'audience avant toute recommandation et veillons à ce que la publicité soit clairement signalée, conformément aux règles suisses de loyauté."
           },
           {
-            "text": "Comme la Suisse partage ses langues avec l'Allemagne, l'Autriche et la France, une campagne suisse peut exister seule ou s'intégrer à un plan DACH ou européen plus large. Notre division Europe à Amsterdam gère les créateurs, les contrats, les validations et le reporting avec une seule équipe."
+            "text": "Comme la Suisse partage ses langues avec l'Allemagne, l'Autriche et la France, une campagne suisse peut exister seule ou s'intégrer à un plan DACH ou européen plus large. Notre équipe à Dubaï gère les créateurs, les contrats, les validations et le reporting avec une seule équipe."
           }
         ]
       },
@@ -1898,7 +1898,7 @@ export const frenchMarketPages: Record<string, TranslatedLocationPage> = {
             "text": "Chaque pays nordique a sa langue et ses créateurs, et un créateur suédois ne touche pas automatiquement la Norvège ou la Finlande. Nous traitons Stockholm, Oslo, Helsinki et Copenhague comme des audiences distinctes, choisissons pour chaque marché entre des contenus en langue locale et en anglais, et veillons à ce que la publicité soit clairement signalée, conformément aux règles de chaque pays en matière de consommation."
           },
           {
-            "text": "Les consommateurs nordiques sont attentifs aux ingrédients, à la durabilité et à la transparence, ce qui fait de la région un bon terrain pour les soins de la peau et la clean beauty. Depuis notre division Europe à Amsterdam, nous gérons les créateurs, les contrats, les validations et le reporting pour un seul pays nordique ou pour les quatre."
+            "text": "Les consommateurs nordiques sont attentifs aux ingrédients, à la durabilité et à la transparence, ce qui fait de la région un bon terrain pour les soins de la peau et la clean beauty. Depuis notre siège à Dubaï, nous gérons les créateurs, les contrats, les validations et le reporting pour un seul pays nordique ou pour les quatre."
           }
         ]
       },

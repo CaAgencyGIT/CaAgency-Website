@@ -18,7 +18,6 @@ export default async function EuropeanMarketLinks({ locale }: { locale: Locale }
       label: locations(market),
       description: t(market),
     })),
-    { href: '/contact#amsterdam', label: locations('officeAmsterdam'), description: t('amsterdam') },
   ]
 
   return (

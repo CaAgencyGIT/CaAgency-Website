@@ -1072,7 +1072,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
           },
           {
             "question": "¿CA Agency tiene su sede en Australia?",
-            "answer": "No. Nuestra sede central está en Dubái, con divisiones en Ámsterdam y Delaware. Gestionamos las campañas australianas en remoto con creadores que viven en Australia, y llevamos el briefing, los contratos, las aprobaciones y los informes con un único equipo."
+            "answer": "No. Nuestra sede central está en Dubái. Gestionamos las campañas australianas en remoto con creadores que viven en Australia, y llevamos el briefing, los contratos, las aprobaciones y los informes con un único equipo."
           },
           {
             "question": "¿Cómo debe identificarse el contenido patrocinado en Australia?",
@@ -1144,7 +1144,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
             "text": "El contenido de los creadores de Sídney tiene un carácter reconocible: playas y costa, fitness y bienestar, clean beauty y una estética luminosa y al aire libre que encaja especialmente bien con el cuidado de la piel y la protección solar. Conectamos tu marca con influencers de Sídney cuyos seguidores viven de verdad en la ciudad y sus alrededores, desde los suburbios del este hasta el Inner West, y comprobamos la ubicación de la audiencia antes de recomendar a nadie."
           },
           {
-            "text": "No somos una agencia con sede en Sídney. Nuestra sede central está en Dubái, con divisiones en Ámsterdam y Delaware, y gestionamos las campañas australianas a distancia, con creadores sobre el terreno. Para las marcas, eso significa un solo equipo para Sídney, el resto de Australia y cualquier otro mercado en el que estés presente, con los mismos informes en todas partes."
+            "text": "No somos una agencia con sede en Sídney. Nuestra sede central está en Dubái, y gestionamos las campañas australianas a distancia, con creadores sobre el terreno. Para las marcas, eso significa un solo equipo para Sídney, el resto de Australia y cualquier otro mercado en el que estés presente, con los mismos informes en todas partes."
           },
           {
             "text": "La belleza y el cuidado de la piel son nuestras categorías principales, incluidas las marcas de belleza coreana que se lanzan en Australia. Planificamos teniendo en cuenta las normas publicitarias australianas desde el primer brief: el contenido patrocinado debe identificarse con claridad, y los productos regulados como productos terapéuticos, entre los que se encuentran muchos protectores solares, tienen límites más estrictos para las recomendaciones pagadas."
@@ -1227,7 +1227,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
         "items": [
           {
             "question": "¿Es CA Agency una agencia de marketing de influencers en Sídney?",
-            "answer": "Gestionamos campañas de marketing de influencers para Sídney, pero no somos una agencia con sede en Sídney. Nuestra sede central está en Dubái, con divisiones en Ámsterdam y Delaware. Un solo equipo gestiona las campañas a distancia y las llevan a cabo creadores que viven en Sídney."
+            "answer": "Gestionamos campañas de marketing de influencers para Sídney, pero no somos una agencia con sede en Sídney. Nuestra sede central está en Dubái. Un solo equipo gestiona las campañas a distancia y las llevan a cabo creadores que viven en Sídney."
           },
           {
             "question": "¿Cómo encuentran influencers de Sídney para una marca?",
@@ -1307,7 +1307,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
             "text": "Los influencers de Melbourne tienden a construir comunidades fieles y participativas en torno a un punto de vista claro, ya sean las rutinas de cuidado de la piel, la moda independiente o la cultura de los callejones y las cafeterías de la ciudad. Conectamos tu marca con creadores cuyos seguidores viven en Melbourne y sus alrededores y cuyo gusto encaja con tu producto, y comprobamos los datos de audiencia antes de recomendar a nadie."
           },
           {
-            "text": "No somos una agencia con sede en Melbourne. Nuestra sede central está en Dubái, con divisiones en Ámsterdam y Delaware, y gestionamos las campañas australianas a distancia, con creadores sobre el terreno. Las marcas cuentan con un solo equipo para Melbourne, Sídney y cualquier otro mercado en el que estén presentes, con los mismos informes en todas partes."
+            "text": "No somos una agencia con sede en Melbourne. Nuestra sede central está en Dubái, y gestionamos las campañas australianas a distancia, con creadores sobre el terreno. Las marcas cuentan con un solo equipo para Melbourne, Sídney y cualquier otro mercado en el que estén presentes, con los mismos informes en todas partes."
           },
           {
             "text": "Para las marcas de belleza y cuidado de la piel, incluidas las marcas de belleza coreana que entran en Australia, las campañas con creadores hacen a menudo el trabajo que tradicionalmente hacían las relaciones públicas de belleza en Melbourne: poner el producto en manos de confianza y delante de la audiencia adecuada. Incorporamos las normas australianas de identificación publicitaria en cada brief, incluidas las normas más estrictas para los productos terapéuticos, como muchos protectores solares."
@@ -1390,7 +1390,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
         "items": [
           {
             "question": "¿Es CA Agency una agencia de influencers en Melbourne?",
-            "answer": "Gestionamos campañas de marketing de influencers para Melbourne, pero no somos una agencia con sede en Melbourne. Nuestra sede central está en Dubái, con divisiones en Ámsterdam y Delaware. Un solo equipo gestiona las campañas a distancia y las llevan a cabo creadores que viven en Melbourne."
+            "answer": "Gestionamos campañas de marketing de influencers para Melbourne, pero no somos una agencia con sede en Melbourne. Nuestra sede central está en Dubái. Un solo equipo gestiona las campañas a distancia y las llevan a cabo creadores que viven en Melbourne."
           },
           {
             "question": "¿En qué se diferencia el marketing de influencers en Melbourne del de Sídney?",
@@ -1425,7 +1425,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
   "europe": {
     "path": "/influencer-marketing-europe",
     "title": "Agencia de influencers para campañas en Europa | CA Agency",
-    "description": "Una agencia de marketing de influencers para Europa: campañas en Alemania, Francia, Suiza, países nórdicos y Reino Unido desde nuestra división de Ámsterdam.",
+    "description": "Una agencia de marketing de influencers para Europa: campañas en Alemania, Francia, Suiza, países nórdicos y Reino Unido desde nuestra sede central en Dubái.",
     "ogImage": "/images/site/og/influencer-marketing-europe-v1.jpg",
     "areaServed": [
       {
@@ -1468,7 +1468,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
     "content": {
       "hero": {
         "title": "Agencia de influencers\npara campañas en Europa",
-        "subtitle": "CA Agency es una agencia de marketing de influencers para Europa que gestiona campañas con creadores para marcas de belleza y cuidado de la piel en Alemania, Francia, Suiza, los países nórdicos y el Reino Unido desde nuestra división de Europa en Ámsterdam.",
+        "subtitle": "CA Agency es una agencia de marketing de influencers para Europa que gestiona campañas con creadores para marcas de belleza y cuidado de la piel en Alemania, Francia, Suiza, los países nórdicos y el Reino Unido desde nuestra sede central en Dubái.",
         "primaryButtonLabel": "Háblanos de tu campaña",
         "primaryButtonHref": "/contact",
         "secondaryButtonLabel": "Ver nuestro trabajo",
@@ -1499,7 +1499,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
             "text": "Europa no es un único mercado. Una campaña que funciona en Berlín necesita otro creador, otro idioma y otro tono en París, Zúrich o Estocolmo. Como agencia de marketing de influencers de servicio integral para Europa, CA Agency planifica cada país según sus propias reglas y, aun así, gestiona toda la campaña con un solo equipo, un solo brief y un solo informe."
           },
           {
-            "text": "Nuestra división de Europa trabaja desde Ámsterdam, junto con nuestra sede central en Dubái y nuestra división de Norteamérica en Delaware. Eso nos permite coordinar creadores en distintas zonas horarias e idiomas, gestionar los contratos y los derechos de uso país por país y mantener la identificación publicitaria en línea con las normas de consumo locales en cada mercado que activamos."
+            "text": "Nuestro equipo trabaja desde nuestra sede central en Dubái. Eso nos permite coordinar creadores en distintas zonas horarias e idiomas, gestionar los contratos y los derechos de uso país por país y mantener la identificación publicitaria en línea con las normas de consumo locales en cada mercado que activamos."
           },
           {
             "text": "Trabajamos sobre todo con marcas de belleza, cuidado de la piel y lifestyle, incluidas las marcas de belleza coreana que entran en Europa por primera vez. Tanto si necesitas contenido de TikTok en alemán, creadores franceses de Instagram o alcance en inglés en los países nórdicos, construimos la combinación de creadores en torno a tus objetivos y medimos cada activación con KPI claros."
@@ -1645,7 +1645,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
             "text": "Alemania es el mayor mercado de consumo de la Unión Europea, y el público alemán espera contenido en su propio idioma de creadores en los que ya confía. CA Agency planifica campañas de influencers para Alemania con creadores de habla alemana, para que tu producto se explique tal como lo preguntaría un cliente alemán."
           },
           {
-            "text": "Los consumidores alemanes leen las listas de ingredientes, comparan reseñas y premian el contenido honesto y detallado por encima del ruido promocional. Conectamos tu marca con creadores cuya audiencia, nicho y tono responden a esa expectativa, y después gestionamos el briefing, los contratos, la aprobación del contenido y los derechos de uso desde nuestra división de Europa en Ámsterdam."
+            "text": "Los consumidores alemanes leen las listas de ingredientes, comparan reseñas y premian el contenido honesto y detallado por encima del ruido promocional. Conectamos tu marca con creadores cuya audiencia, nicho y tono responden a esa expectativa, y después gestionamos el briefing, los contratos, la aprobación del contenido y los derechos de uso desde nuestra sede central en Dubái."
           },
           {
             "text": "Como el alemán se comparte con Austria y la mayor parte de Suiza, una sola campaña bien planificada puede llegar a toda la región DACH (Alemania, Austria y Suiza). Adaptamos la combinación de creadores y los detalles que cambian en cada país, y presentamos los resultados de cada mercado por separado."
@@ -1779,7 +1779,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
             "text": "Francia también regula el marketing con creadores más de cerca que la mayoría de los países. Desde la ley del 9 de junio de 2023 sobre la influencia comercial, el contenido pagado debe llevar una etiqueta clara \"Publicité\" o \"Collaboration commerciale\", y algunas categorías de producto están restringidas. Explicamos estas normas a los creadores y revisamos cada publicación antes de que salga."
           },
           {
-            "text": "Desde nuestra división de Europa en Ámsterdam nos ocupamos de la selección de creadores, los contratos, la aprobación del contenido, los derechos de uso y los informes, para que tu equipo tenga un único punto de contacto para Francia y para cualquier mercado vecino que añadas más adelante."
+            "text": "Desde nuestra sede en Dubái nos ocupamos de la selección de creadores, los contratos, la aprobación del contenido, los derechos de uso y los informes, para que tu equipo tenga un único punto de contacto para Francia y para cualquier mercado vecino que añadas más adelante."
           }
         ]
       },
@@ -1910,7 +1910,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
             "text": "Los consumidores suizos valoran la calidad y la discreción, y responden a creadores que se sienten locales y no importados. Seleccionamos creadores cuyos seguidores están realmente en Suiza, comprobamos los datos de audiencia antes de recomendar a nadie y mantenemos la publicidad claramente identificada, en línea con las normas suizas de lealtad comercial."
           },
           {
-            "text": "Como Suiza comparte idiomas con Alemania, Austria y Francia, una campaña suiza puede funcionar por sí sola o integrarse en un plan DACH o europeo más amplio. Nuestra división de Europa en Ámsterdam gestiona los creadores, los contratos, las aprobaciones y los informes con un solo equipo."
+            "text": "Como Suiza comparte idiomas con Alemania, Austria y Francia, una campaña suiza puede funcionar por sí sola o integrarse en un plan DACH o europeo más amplio. Nuestro equipo en Dubái gestiona los creadores, los contratos, las aprobaciones y los informes con un solo equipo."
           }
         ]
       },
@@ -2049,7 +2049,7 @@ export const spanishLocationPages: Record<string, TranslatedLocationPage> = {
             "text": "Cada país nórdico tiene su propio idioma y sus propios creadores, y un creador sueco no llega automáticamente a Noruega ni a Finlandia. Planificamos Estocolmo, Oslo, Helsinki y Copenhague como audiencias separadas, elegimos en cada mercado entre contenido en el idioma local y contenido en inglés, y mantenemos la publicidad claramente identificada, en línea con las normas de consumo de cada país."
           },
           {
-            "text": "A los consumidores nórdicos les importan los ingredientes, la sostenibilidad y la transparencia, lo que hace que la región encaje bien con el cuidado de la piel y la clean beauty. Desde nuestra división de Europa en Ámsterdam gestionamos los creadores, los contratos, las aprobaciones y los informes para un solo país nórdico o para los cuatro."
+            "text": "A los consumidores nórdicos les importan los ingredientes, la sostenibilidad y la transparencia, lo que hace que la región encaje bien con el cuidado de la piel y la clean beauty. Desde nuestra sede en Dubái gestionamos los creadores, los contratos, las aprobaciones y los informes para un solo país nórdico o para los cuatro."
           }
         ]
       },

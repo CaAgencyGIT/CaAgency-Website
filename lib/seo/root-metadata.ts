@@ -122,18 +122,6 @@ export const organizationJsonLd = {
     addressRegion: 'Dubai',
     addressCountry: 'AE',
   },
-  department: {
-    '@type': 'Organization',
-    '@id': `${siteUrl}/contact#amsterdam`,
-    name: 'CA Agency Europe Division',
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: 'Johan Huizingalaan 763A',
-      postalCode: '1066 VH',
-      addressLocality: 'Amsterdam',
-      addressCountry: 'NL',
-    },
-  },
   contactPoint: {
     '@type': 'ContactPoint',
     contactType: 'customer service',

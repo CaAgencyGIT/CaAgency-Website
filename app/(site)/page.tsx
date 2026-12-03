@@ -94,7 +94,7 @@ export default async function HomePage() {
           <ScrollReveal delay={0.35} yOffset={20}>
             <div className="mx-auto mt-20 max-w-[1180px] tablet:mt-16 mobile:mt-12">
               <p className="mb-10 text-center font-jost text-[12px] font-medium uppercase tracking-[0.25em] text-foreground-gray mobile:mb-8">
-                Our Departments
+                Markets we serve
               </p>
               <div className="mx-auto mb-14 max-w-[900px] tablet:mb-12 mobile:mb-8">
                 <DepartmentsMap />

@@ -49,7 +49,7 @@ export const frenchLocationPages = {
             text: "La France encadre aussi le marketing d'influence plus strictement que la plupart des pays. Depuis la loi du 9 juin 2023 sur l'influence commerciale, les contenus rémunérés doivent porter clairement la mention « Publicité » ou « Collaboration commerciale », et certaines catégories de produits sont restreintes. Nous informons les créateurs de ces règles et vérifions chaque publication avant sa mise en ligne.",
           },
           {
-            text: "Depuis notre division Europe à Amsterdam, nous gérons la sélection des créateurs, les contrats, la validation des contenus, les droits d'utilisation et le reporting. Votre équipe dispose ainsi d'un seul interlocuteur pour la France et pour tout marché voisin que vous ajouterez ensuite.",
+            text: "Depuis notre siège à Dubaï, nous gérons la sélection des créateurs, les contrats, la validation des contenus, les droits d'utilisation et le reporting. Votre équipe dispose ainsi d'un seul interlocuteur pour la France et pour tout marché voisin que vous ajouterez ensuite.",
           },
         ],
       },

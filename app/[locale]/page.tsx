@@ -96,10 +96,6 @@ export default async function HomePage({ params }: Props) {
               <strong><CountUp value={10} suffix="+" duration={1200} /></strong>
               <span>{tAbout('statLanguages')}</span>
             </div>
-            <div>
-              <strong><CountUp value={3} duration={1000} /></strong>
-              <span>{tAbout('statOffices')}</span>
-            </div>
           </ScrollReveal>
           {/* Tagline */}
           <ScrollReveal delay={0.3} yOffset={20}>

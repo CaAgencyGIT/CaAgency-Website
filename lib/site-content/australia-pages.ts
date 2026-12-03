@@ -50,7 +50,7 @@ export const sydneyPageDefaults: LocationPageContent = {
         text: 'Sydney creator content has a recognisable character: beaches and coastline, fitness and wellness, clean beauty, and a bright outdoor aesthetic that suits skincare and sun care especially well. We match your brand with Sydney influencers whose followers actually live in and around the city, from the eastern suburbs to the inner west, and check audience location before we recommend anyone.',
       },
       {
-        text: 'We are not a Sydney-based agency. Our headquarters are in Dubai, with divisions in Amsterdam and Delaware, and we run Australian campaigns remotely with creators on the ground. For brands, that means one team for Sydney, the rest of Australia, and any other market you are active in, with the same reporting everywhere.',
+        text: 'We are not a Sydney-based agency. Our headquarters are in Dubai, and we run Australian campaigns remotely with creators on the ground. For brands, that means one team for Sydney, the rest of Australia, and any other market you are active in, with the same reporting everywhere.',
       },
       {
         text: 'Beauty and skincare are our core categories, including Korean beauty brands launching in Australia. We plan around Australian advertising rules from the first brief: sponsored content has to be clearly disclosed, and products regulated as therapeutic goods, which includes many sunscreens, have stricter limits on paid endorsements.',
@@ -81,7 +81,7 @@ export const sydneyPageDefaults: LocationPageContent = {
     items: [
       {
         question: 'Is CA Agency an influencer marketing agency in Sydney?',
-        answer: 'We run influencer marketing campaigns for Sydney, but we are not based there. Our headquarters are in Dubai, with divisions in Amsterdam and Delaware. Campaigns are managed remotely by one team and delivered by creators who live in Sydney.',
+        answer: 'We run influencer marketing campaigns for Sydney, but we are not based there. Our headquarters are in Dubai. Campaigns are managed remotely by one team and delivered by creators who live in Sydney.',
       },
       {
         question: 'How do you find Sydney influencers for a brand?',
@@ -131,7 +131,7 @@ export const melbournePageDefaults: LocationPageContent = {
         text: 'Melbourne influencers tend to build loyal, engaged communities around a clear point of view, whether that is skincare routines, independent fashion, or the city’s laneway and cafe culture. We match your brand with creators whose followers live in and around Melbourne and whose taste fits your product, and we check audience data before we recommend anyone.',
       },
       {
-        text: 'We are not a Melbourne-based agency. Our headquarters are in Dubai, with divisions in Amsterdam and Delaware, and we run Australian campaigns remotely with creators on the ground. Brands get one team for Melbourne, Sydney, and every other market they are active in, with the same reporting everywhere.',
+        text: 'We are not a Melbourne-based agency. Our headquarters are in Dubai, and we run Australian campaigns remotely with creators on the ground. Brands get one team for Melbourne, Sydney, and every other market they are active in, with the same reporting everywhere.',
       },
       {
         text: 'For beauty and skincare brands, including Korean beauty brands entering Australia, creator campaigns often do the work that beauty PR in Melbourne traditionally did: getting product into trusted hands and in front of the right audience. We build Australian disclosure rules into every brief, including the stricter rules for therapeutic goods such as many sunscreens.',
@@ -162,7 +162,7 @@ export const melbournePageDefaults: LocationPageContent = {
     items: [
       {
         question: 'Is CA Agency an influencer agency in Melbourne?',
-        answer: 'We run influencer marketing campaigns for Melbourne, but we are not based there. Our headquarters are in Dubai, with divisions in Amsterdam and Delaware. Campaigns are managed remotely by one team and delivered by creators who live in Melbourne.',
+        answer: 'We run influencer marketing campaigns for Melbourne, but we are not based there. Our headquarters are in Dubai. Campaigns are managed remotely by one team and delivered by creators who live in Melbourne.',
       },
       {
         question: 'How is influencer marketing in Melbourne different from Sydney?',

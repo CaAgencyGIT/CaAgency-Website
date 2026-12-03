@@ -62,7 +62,7 @@
     "faq": "FAQ"
   },
   "footer": {
-    "departments": "Abteilungen",
+    "departments": "Märkte",
     "tagline": "Wir vertreten Top-Talente, die die Medien von heute prägen",
     "info": "Menü",
     "moreInfo": "Weitere Infos",
@@ -76,11 +76,9 @@
     "privacyPolicy": "Datenschutzerklärung",
     "description": "CA Agency ist eine führende Full-Service-Agentur für Talentmanagement und Marketing, die Marken durch Strategie, Produktion und performanceorientierte Kampagnen mit Creators verbindet.",
     "address": "Meydan Grandstand, 6. Etage, Meydan Road, Nad Al Sheba, Dubai, Vereinigte Arabische Emirate",
-    "usBranchLabel": "US-Niederlassung",
     "registrationNo": "Registrierungsnr.: 2417532.01"
   },
   "europeanCampaigns": {
-    "amsterdam": "Planen Sie einen Start in mehreren Ländern? Schicken Sie dem Team in Amsterdam ein gemeinsames Briefing mit Zielmärkten, Sprachen und Startterminen.",
     "heading": "Kampagnen nach Markt planen",
     "germany": "Prüfen Sie vor dem Start, welcher Anteil der Community in Deutschland lebt. So lässt sich entscheiden, ob dasselbe Briefing auch für Österreich passt.",
     "france": "Geben Sie den Creators für einen Skincare-Launch die französischen Produktnamen und einen Link zu einem Händler, bei dem ihre Community bestellen kann.",
@@ -91,8 +89,6 @@
   "locations": {
     "northAmerica": "Nordamerika",
     "officeDubai": "Dubai, VAE",
-    "officeDelaware": "Delaware, USA",
-    "officeAmsterdam": "Amsterdam, Niederlande",
     "europe": "Europa",
     "middleEast": "Naher Osten",
     "dubai": "Dubai",
@@ -155,10 +151,9 @@
     "panelText": "Deshalb beginnen wir beim Creator, nicht bei der Followerzahl. Wir bringen Marken mit den Menschen zusammen, denen ihre Zielgruppe schon zuhört, und übernehmen Strategie, Content und Reporting selbst.",
     "stripLabel": "Kampagnenbilder von CA Agency Creatorn",
     "officesTitle": "In Dubai verwurzelt, weltweit tätig",
-    "officesText": "Von unserem Hauptsitz in Dubai und unseren Niederlassungen in den USA und den Niederlanden arbeiten wir mit Creatorn und Marken in Nordamerika, Europa, dem Nahen Osten und Asien.",
+    "officesText": "Von unserem Hauptsitz in Dubai arbeiten wir mit Creatorn und Marken in Nordamerika, Europa, dem Nahen Osten und Asien.",
     "statFounded": "Gegründet in Dubai",
     "statCampaigns": "Creator-Kampagnen",
-    "statOffices": "Standorte",
     "closingTitle": "Wir bleiben nah an Creatorn, weil wir jeden Tag mit ihnen arbeiten.",
     "closingButton": "Mit uns arbeiten",
     "title": "Über uns – Experten für Influencer-Marketing",
@@ -182,7 +177,7 @@
     "story2Title": "Was uns antreibt",
     "story2Text": "Beauty, Hautpflege und die Menschen, die sie lebendig machen. Uns fasziniert, wie ein einzelner Creator den Blick auf ein Produkt verändern kann, und mit derselben Sorgfalt bauen wir die Karriere jedes Talents langfristig auf.",
     "story3Title": "Was uns unterscheidet",
-    "story3Text": "Ein Team, von Anfang bis Ende. Talentmanagement, Kampagnenstrategie, Content-Produktion und Reporting unter einem Dach, zwischen Dubai, den USA und den Niederlanden. Marken gewinnen einen Partner, der die Creator persönlich kennt; Creator eine Agentur, die mit ihnen aufbaut, nicht um sie herum."
+    "story3Text": "Ein Team, von Anfang bis Ende. Talentmanagement, Kampagnenstrategie, Content-Produktion und Reporting unter einem Dach, von Dubai aus, mit unserem weltweiten Creator-Netzwerk. Marken gewinnen einen Partner, der die Creator persönlich kennt; Creator eine Agentur, die mit ihnen aufbaut, nicht um sie herum."
   },
   "talents": {
     "eyebrow": "CA AGENCY",
@@ -309,14 +304,8 @@
     "findOnMaps": "Auf Google Maps finden",
     "openInMaps": "In Maps öffnen",
     "mapTitle": "Karte mit dem Hauptsitz von CA Agency im Meydan Grandstand, Dubai",
-    "usOfficeLabel": "CA Agency US-Niederlassung",
-    "usDivision": "Vereinigte Staaten — Division Nordamerika",
-    "usMapTitle": "Karte mit dem US-Büro von CA Agency in der Orange Street, Wilmington, Delaware",
-    "nlOfficeLabel": "CA Agency Niederlassung Europa",
-    "nlDivision": "Niederlande — Division Europa",
-    "nlMapTitle": "Karte mit dem europäischen Büro von CA Agency im B. Amsterdam, Johan Huizingalaan, Amsterdam, Niederlande",
-    "mapHeading": "Von Dubai bis nach Europa und in die USA",
-    "mapIntro": "CA Agency wurde in Dubai gegründet, wo unsere globale Division sitzt. Unsere Division Europa arbeitet von Amsterdam in den Niederlanden aus, unsere Division Nordamerika von Wilmington, Delaware. Wähle ein Büro für die Details oder schreib uns oben eine Nachricht."
+    "mapHeading": "Du findest uns in Dubai",
+    "mapIntro": "CA Agency hat ihren Sitz in Dubai, Vereinigte Arabische Emirate. Wähle das Büro für die Details oder schreib uns oben eine Nachricht."
   },
   "contactForm": {
     "thankYou": "Danke!",
