@@ -114,11 +114,6 @@ export default async function ContactPage({ params }: Props) {
                     info@caagency.com
                   </a>
                 </li>
-                <li>
-                  <a href="tel:+97148869229" dir="ltr" className="underline decoration-black/25 underline-offset-[6px] transition-colors hover:decoration-black">
-                    +971 4 886 9229
-                  </a>
-                </li>
               </ul>
               <div className="flex gap-3">
                 {defaultFooterContent.socialLinks.map((social) => (
